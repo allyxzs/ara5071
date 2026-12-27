@@ -1,0 +1,33 @@
+{
+ "n": 5071,
+ "name": "Graphic Novels Organizer",
+ "function": "graphic novels organizer with cards, collections, records and shared responsibilities",
+ "palette": "#ffadad",
+ "layout": "page",
+ "port": 50710,
+ "defaults": [
+  24.0,
+  6.0,
+  2.0,
+  10.0
+ ],
+ "result": [
+  18.0,
+  1.8,
+  24.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (graphic novel chapters)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 30 q-16-12-36-8 v72 q20-4 36 8 q16-12 36-8 V22 q-20-4-36 8 Z M60 30 v72\" fill=\"none\" stroke=\"#ffadad\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M34 42 q10-2 18 3 M68 45 q8-5 18-3\" fill=\"none\" stroke=\"#ffadad\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
